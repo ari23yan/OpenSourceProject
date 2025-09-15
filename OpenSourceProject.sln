@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenSource.Presentation", "src\OpenSource.Presentation\OpenSource.Presentation.csproj", "{AC22118C-EA82-4BEA-AB1D-115040E8E722}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenSource.Application", "src\OpenSource.Application\OpenSource.Application.csproj", "{2688EB99-9057-4400-A126-8037A031DF56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenSource.Data", "src\OpenSource.Data\OpenSource.Data.csproj", "{F77DD0E4-910C-4454-969F-DA400218F281}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenSource.Domain", "src\OpenSource.Domain\OpenSource.Domain.csproj", "{9490256E-C1D8-4C01-8125-275C737D08C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenSource.Ioc", "src\OpenSource.Ioc\OpenSource.Ioc.csproj", "{CB4DA736-2989-443D-AF7C-1901DCCE9EE2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "src\Solution Items", "{CE62645B-7401-4E2E-BB3F-38F4EF46DBF1}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC22118C-EA82-4BEA-AB1D-115040E8E722}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC22118C-EA82-4BEA-AB1D-115040E8E722}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC22118C-EA82-4BEA-AB1D-115040E8E722}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC22118C-EA82-4BEA-AB1D-115040E8E722}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2688EB99-9057-4400-A126-8037A031DF56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2688EB99-9057-4400-A126-8037A031DF56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2688EB99-9057-4400-A126-8037A031DF56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2688EB99-9057-4400-A126-8037A031DF56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F77DD0E4-910C-4454-969F-DA400218F281}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F77DD0E4-910C-4454-969F-DA400218F281}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F77DD0E4-910C-4454-969F-DA400218F281}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F77DD0E4-910C-4454-969F-DA400218F281}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9490256E-C1D8-4C01-8125-275C737D08C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9490256E-C1D8-4C01-8125-275C737D08C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9490256E-C1D8-4C01-8125-275C737D08C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9490256E-C1D8-4C01-8125-275C737D08C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB4DA736-2989-443D-AF7C-1901DCCE9EE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB4DA736-2989-443D-AF7C-1901DCCE9EE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB4DA736-2989-443D-AF7C-1901DCCE9EE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB4DA736-2989-443D-AF7C-1901DCCE9EE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2AEADC1A-BEB4-4EA4-9B51-34A06E2D98B7}
+	EndGlobalSection
+EndGlobal
